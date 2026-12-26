@@ -1,6 +1,6 @@
 # Sistema de Reembolsos
 
-Projeto que fiz no bootcamp de Java com IA da DIO, com apoio de IA, para praticar Padrões de Projeto.
+Projeto que fiz no bootcamp de Java com IA da DIO, para praticar Padrões de Projeto.
 
 A ideia é simples: você envia um pedido de reembolso e a API responde se ele foi aprovado (e por quem) ou por que foi recusado.
 
