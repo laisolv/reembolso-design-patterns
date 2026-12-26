@@ -25,6 +25,7 @@ class ReembolsoTest {
         verificar(Categoria.ALIMENTACAO, "200.01", true, null,
                 "Alimentação tem limite de R$ 200,00 por pedido");
         verificar(Categoria.EQUIPAMENTO, "100.00", true, " ", "Equipamento exige justificativa");
+        verificar(Categoria.HOSPEDAGEM, "300.00", false, null, "Hospedagem exige comprovante");
     }
 
     private void verificar(Categoria c, String valor, boolean comprovante,

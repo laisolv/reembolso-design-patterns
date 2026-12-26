@@ -1,3 +1,3 @@
 package com.exemplo.reembolso.model;
 
-public enum Categoria { VIAGEM, ALIMENTACAO, EQUIPAMENTO }
+public enum Categoria { VIAGEM, ALIMENTACAO, EQUIPAMENTO, HOSPEDAGEM}
